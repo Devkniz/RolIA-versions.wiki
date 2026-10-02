@@ -1,0 +1,1 @@
+[Télécharger RolIA](https://github.com/Devkniz/RolIA-versions/releases/latest) · [Historique des versions](Historique-des-versions) · Ce wiki est publié depuis le dépôt de RolIA : les modifications faites ici seront remplacées à la prochaine publication.
