@@ -19,7 +19,7 @@ Le plus simple si tu as déjà un abonnement Claude.
 Pour tester RolIA sans payer.
 
 1. Ouvre [Google AI Studio](https://aistudio.google.com/api-keys) et connecte-toi avec ton compte Google.
-2. Clique **Create API key**, puis copie la clé (elle commence par `AIza`).
+2. Clique **Create API key**, puis copie la clé (elle commence par `AQ.` ; une ancienne clé en `AIza` est aussi acceptée).
 3. Colle-la dans RolIA et clique **Enregistrer**.
 
 À savoir :

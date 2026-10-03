@@ -2,6 +2,21 @@
 
 Ce qui change pour toi à chaque version de RolIA, de la plus récente à la plus ancienne. RolIA installé (Windows, AppImage) se met à jour tout seul : voir [Installation](Installation#les-mises-à-jour).
 
+## RolIA 0.9.1 · 3 octobre 2026
+
+### Ajouté
+
+- Le wiki de RolIA, sur le dépôt des installeurs : installation, premiers pas, la liste des fonctionnalités et une page détaillée par rubrique, avec des captures d’écran.
+- Chaque page du guide intégré renvoie à sa page du wiki (« Tout le détail dans le wiki »).
+- Le connecteur Claude Desktop (`rolia.mcpb`) est joint à chaque version publiée, à côté des installeurs ; il a aussi été ajouté à la 0.9.0. Claude Desktop affiche désormais ses 14 outils et sa vraie version.
+
+### Corrigé
+
+- Les clés Google AI Studio qui commencent par `AQ.` (les seules délivrées par Google depuis fin mai 2026) étaient refusées : elles sont maintenant acceptées.
+- La page « Premiers pas » du guide montrait une capture d’une ancienne version des Réglages.
+
+[Télécharger RolIA 0.9.1](https://github.com/Devkniz/RolIA-versions/releases/tag/v0.9.1)
+
 ## RolIA 0.9.0 · 1er octobre 2026
 
 Première version publique, pour Windows et Linux, avec mises à jour automatiques.
