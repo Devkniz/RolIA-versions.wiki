@@ -22,6 +22,11 @@ Ferme RolIA complètement et relance-le. Si le message revient, signale-le (voir
 **« Aucune clé enregistrée. Le chat intégré en a besoin. »**
 L’accès choisi demande une clé : colle-la dans Réglages › Accès à l’IA, puis **Enregistrer**. Voir [Connexion à une IA](Connexion-à-une-IA).
 
+**Sous Linux : « Aucun trousseau trouvé », la clé n’est pas enregistrée.**
+RolIA chiffre les clés avec le trousseau de ton bureau et refuse de les garder en clair. Installe et lance un trousseau compatible « Secret Service » : `gnome-keyring` (paquet du même nom), ou KeePassXC avec l’intégration Secret Service activée. Puis relance RolIA. Sous KDE, c’est KWallet qui sert. L’abonnement Claude, lui, n’a pas besoin de clé.
+
+Si tu ne peux pas installer de trousseau, coche **Enregistrer quand même, sans chiffrement** sous le champ de la clé : elle est alors gardée dans un fichier que seul ton compte peut lire, et les Réglages affichent « (sans trousseau) ». Toute personne ou tout programme utilisant ton compte pourra la lire.
+
 **Avec « Mon compte Claude », les agents ne répondent pas.**
 RolIA passe par Claude Code : il doit être installé sur ce poste et connecté à ton compte Pro ou Max. Lance `claude` dans un terminal pour vérifier ta connexion.
 
@@ -82,4 +87,11 @@ Coche **Déposer des propositions…** dans la rubrique Connecteurs. Le journal 
 
 ## Signaler un problème
 
-Note la version (en bas du menu de gauche, « Version x.y.z · système »), ce que tu faisais et le message affiché, et transmets-les au développeur.
+En bas du menu de gauche, sous les rubriques :
+
+- **Signaler un bug** ouvre, dans ton navigateur, le formulaire « Signaler un bug » du dépôt de RolIA ;
+- **Faire une remarque** ouvre le formulaire des idées et des améliorations.
+
+RolIA y remplit seul la version, le système et le type d’accès à l’IA (jamais ta clé). Il te reste à dire ce que tu faisais et ce que tu as vu ; une capture d’écran aide beaucoup. Il faut un compte GitHub (gratuit).
+
+Les formulaires sont **publics** : n’y colle jamais de clé API, ni ce que tu veux garder secret de ta campagne.

@@ -8,6 +8,12 @@ RolIA s’ouvre sur la rubrique **Campagne**, avec un encadré de bienvenue qui 
 
 ![Le premier lancement](images/accueil.png)
 
+### Envie de voir avant de créer ?
+
+Clique **Découvrir la démo**, sous le formulaire de création : RolIA ouvre « Les Amnésiques (démo) », une enquête de L’Appel de Cthulhu (Arkham, 1924) après deux séances jouées. Chaque rubrique y est déjà remplie (PJ, canon, frise, plan, propositions à valider, compte rendu de séance) et commence par un encart **Dans la démo** qui explique ce que tu vois. Replie-le d’un clic quand tu as compris.
+
+La démo est une campagne comme les autres, dans ton dossier RolIA : tu peux tout y modifier. **Découvrir la démo** la rouvre telle que tu l’as laissée.
+
 ## 2. Brancher l’IA
 
 Ouvre **Réglages** (en bas du menu de gauche), section **Accès à l’IA** :

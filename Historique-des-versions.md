@@ -2,6 +2,19 @@
 
 Ce qui change pour toi à chaque version de RolIA, de la plus récente à la plus ancienne. RolIA installé (Windows, AppImage) se met à jour tout seul : voir [Installation](Installation#les-mises-à-jour).
 
+## RolIA 0.9.2 · 3 octobre 2026
+
+### Ajouté
+
+- **Découvrir la démo**, sur l’écran des campagnes : une campagne de L’Appel de Cthulhu déjà remplie (PJ, canon, frise, plan, propositions, compte rendu de séance), avec dans chaque rubrique un encart qui explique ce qu’on y voit.
+- **Signaler un bug** et **Faire une remarque**, en bas du menu de gauche : un formulaire s’ouvre dans le navigateur, déjà rempli avec la version, le système et le type d’accès à l’IA (jamais la clé).
+
+### Corrigé
+
+- Sous Linux, sur un bureau qu’Electron ne reconnaît pas (i3, Sway, Hyprland…), RolIA ne trouvait pas le trousseau même quand il tournait : il le cherche maintenant par « Secret Service ». Sans aucun trousseau, RolIA dit quoi installer, ou garde la clé sans chiffrement si tu le demandes explicitement (fichier lisible par ton seul compte).
+
+[Télécharger RolIA 0.9.2](https://github.com/Devkniz/RolIA-versions/releases/tag/v0.9.2)
+
 ## RolIA 0.9.1 · 3 octobre 2026
 
 ### Ajouté
